@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZZIhHjNL0s1bzWm8qHIGhspQkoTcSGsF_Oe35SL_Kng&s=10);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: #c9cfd7;
+    padding: 10px 0;
+    text-align: center;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    img{
+        width: 70px;
+        height: 70px;
+    background-color: #6e86c8;
+    
+    }
+    button{
+        background-color: #4a69bd;
+        color: white;
+        width: 100px;
+        height: 50px;
+    }
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+a{
+    text-decoration: none;
+    color: #141518;
+    font-size: 18px;
+    font-weight: bold;
+}
+/* Header Section */
+.header-section {
+    background-color: #6e86c8;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Section Styling */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Profile Section */
+.profile-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.profile-text {
+    width: 60%;
+}
+
+.profile-image img {
+    width: 250px;
+    height: 250px;
+    border: 3px solid #4a69bd;
+}
+
+/* Headings */
+h2 {
+    color: #4a69bd;
+}
+
+/* Skills List */
+.skills-section ol li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+/* Contact Form */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #0f9ccb;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #4a69bd;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #023e8a;
+    transform: translateY(-2px);
+}
+
+/* Mobile Responsive */
+@media(max-width:768px){
+    header{
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav ul{
+        flex-direction: column;
+        gap: 10px;
+        padding: 0;
+        
+    }
+    .profile-container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-image img{
+        width: 180px;
+        height: 180px;
+    }
+
+    .header-section h1{
+        font-size: 2.2rem;
+    }
+}
