@@ -3,8 +3,48 @@ body {
     background-color: #98d2fb;
     margin: 0;
     padding: 0;
+    background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2xlYW4lMjB3YXRlcnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60');
+background-size: cover;
+
 }
 
+header{
+    background-color: #96a3c6;
+    padding: 10px 0;
+    text-align: center;
+}
+img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+button{
+    background-color: #4a69bd;
+    color: white;
+    border: none;
+  width: 100px;
+    height: 60px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+nav{
+    display: flex;
+    justify-content:space-around;
+    flex-direction: row;
+;
+}
+nav ul {
+   
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.882);
+    font-weight: bold;
+    font-size: 18px;
+}
 /* Header Section */
 .header-section {
     background-color: #6e86c8;
@@ -77,4 +117,19 @@ button {
 
 button:hover {
     background-color: #3b5998;
+}
+@media(max-width:768px){
+    .profile-container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-image img{
+        width: 180px;
+        height: 180px;
+    }
+
+    .header-section h1{
+        font-size: 2.2rem;
+    }
 }
